@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home builders</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <!-- class="bg-[url(/images/black.jpg)]" -->
+     <div  class="bg-[url(/images/black.jpg)] h-100vh">
+        <!-- nav bar -->
+         <nav class="flex items-center p-5 flex-5 ">
+            <!-- logo -->
+             <img class="w-40 cursor-pointer" src="./images/home-removebg-preview.png" alt="home">
+             <!-- nav menu -->
+              <!-- Menu Button (3 lines) -->
+<button id="menu-btn" class="md:hidden text-gray-700 hover:text-blue-600 focus:outline-none">
+  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+       viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round"
+          d="M4 6h16M4 12h16M4 18h16"/>
+  </svg>
+</button>
+
+<!-- Navbar (hidden on mobile, visible on desktop) -->
+<div id="menu"
+     class="hidden flex-col space-y-2 mt-3 transition-all duration-300 ease-in-out md:flex md:flex-row md:space-x-6 md:mt-0">
+  <a href="#" class="text-white px-5 hover:text-blue-600">Home</a>
+  <a href="#" class="text-white px-5 hover:text-blue-600">About Us </a>
+  <a href="#" class="text-white px-5 hover:text-blue-600">Designs</a>
+  <a href="#" class="text-white px-5 hover:text-blue-600">Call Us</a>
+</div>
+
+<script>
+  // Toggle navbar with Tailwind hidden class
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("menu");
+
+  btn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");   // open/close
+  });
+</script>
+              <!-- <ul id="menu" class="flex-1 text-center hidden md:flex">
+                <li class="list-none inline-block"><a class="text-white px-5" href="">HOME</a></li>
+                <li class="list-none inline-block"><a class="text-white px-5" href="">ABOUT US</a></li>
+                <li class="list-none inline-block"><a class="text-white px-5" href="">DESIGNS</a></li>
+                <li class="list-none inline-block"><a class="text-white px-5" href="">CALL US</a></li>
+              </ul> -->
+              <!-- cart -->
+               <img class="w-20" src="./images/profile-removebg-preview.png" alt="cart">
+         </nav>
+         <!-- landing section -->
+         <div class="landing grid md:grid-cols-2 gap-3 items-center">
+            <div class="content text-white">
+                <h1 class="text-6xl mb-10 ml-6 font-semibold leading-19">Crafting Timeless <br> Architectural <br> Masterpieces</h1>
+                <p class="ml-6">Our construction company in Indore blends innovative design with unparalleled craftsmanship to create homes that stand as testaments to beauty, functionality, and sustainability for generations to come</p>
+                <div class="mt-10 ml-8">
+                    <a href="" class="bg-green-400 px-5 py-5 font-medium mr-20 hover:bg-transparent hover:border hover:border-orange-400">1000+ designs</a>
+                    <a href=""class="bg-blue-400 px-3 py-3 rounded-3xl hover:bg-transparent hover:border hover:border-blue-400">Contact us</a>
+                </div>
+
+            </div>
+            <img class="h-120 mt-20 ml-10 w-150" src="./images/design.jpg" alt="design">
+         </div>
+         <!--cards  -->
+         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="w-96 p-6 bg-white rounded-lg shadow-md mt-20">
+                <h3 class="font-semibold text-xl">Model 1</h3>
+        <img src="http://www.freshpalace.com/wp-content/uploads/2013/07/Glass-Balustrading-Terrace-Pool-Evening-Lighting-Riverside-Home-in-Perth-Australia.jpg" alt="">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero ratione in laudantium et maiores animi quam beatae commodi voluptatum veniam saepe, magnam ad recusandae alias repellat pariatur mollitia? Quasi, molestiae.</p>
+        <a href="" class="bg-yellow-400 px-3 py-5 font-medium mr-20">for more details</a>
+
+       </div>
+       <div class="w-96 p-6 bg-white rounded-lg shadow-md mt-20">
+                <h3 class="font-semibold text-xl">Model 2</h3>
+        <img src="http://static1.squarespace.com/static/58e1ee3c03596ea58499b620/t/5a040e6b71c10b1577cf007f/1510216572622/023.jpg?format=1500w" alt="">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero ratione in laudantium et maiores animi quam beatae commodi voluptatum veniam saepe, magnam ad recusandae alias repellat pariatur mollitia? Quasi, molestiae.</p>
+        <a href="" class="bg-yellow-400 px-3 py-5 font-medium mr-20">for more details</a>
+
+       </div>
+       <div class="w-96 p-6 bg-white rounded-lg shadow-md mt-20">
+                <h3 class="font-semibold text-xl">Model 3</h3>
+        <img class="h-58" src="https://wilmek.com/wp-content/uploads/2025/05/3-2.png" alt="">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero ratione in laudantium et maiores animi quam beatae commodi voluptatum veniam saepe, magnam ad recusandae alias repellat pariatur mollitia? Quasi, molestiae.</p>
+        <a href="" class="bg-yellow-400 px-3 py-5 font-medium mr-20">for more details</a>
+
+       </div>
+
+         </div>
+         <!-- Footer -->
+  <footer class="bg-blue-900 text-black-300 mt-35">
+    <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Column 1 -->
+      <div>
+        <h2 class="text-xl font-semibold text-white mb-4">About Us</h2>
+        <p class="text-gray-400 text-sm">
+          We are a team dedicated to building beautiful and dreamful home with love.
+        </p>
+      </div>
+
+      <!-- Column 2 -->
+      <div>
+        <h2 class="text-xl font-semibold text-white mb-4">Quick Links</h2>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Home</a></li>
+          <li><a href="#" class="hover:text-white">Services</a></li>
+          <li><a href="#" class="hover:text-white">About</a></li>
+          <li><a href="#" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div>
+        <h2 class="text-xl font-semibold text-white mb-4">Follow Us</h2>
+        <div class="flex space-x-4">
+          <a href="#" class="hover:text-white">🌐</a>
+          <a href="#" class="hover:text-white">🐦</a>
+          <a href="#" class="hover:text-white">📘</a>
+          <a href="#" class="hover:text-white">📸</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-red-700 text-center py-4 text-sm text-yellow-500">
+      © 2025 Your Company. All rights reserved.
+    </div>
+  </footer>
+
+         
+
+
+    </div>
+</body>
+</html>
